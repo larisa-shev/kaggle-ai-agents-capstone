@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache, bytecode, and linting tools
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environment variables, API keys, and credentials (never push to prod/public!)
+.env
+.env.local
+.env.*.local
+*.secrets
+secrets.toml
+
+# Development-specific files (Jupyter / Kaggle checkpoints)
+.ipynb_checkpoints/
+
+# OS generated files
+.DS_Store
+Thumbs.db
